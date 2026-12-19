@@ -19,6 +19,10 @@ Notebook hasil latihan dictionary Python (Latihan 1-10) dengan konteks data alat
 9. Mengubah sekaligus dengan `update()`, menghapus dengan `del` dan `pop()`
 10. Dictionary berisi list menjadi tabel pandas
 
+### `LATIHAN_DICTIONARY_PYTHON_KE_2.ipynb`
+
+Notebook 20 soal pengulangan dictionary dengan konteks data toko/produk. Soal-soal ini sudah selesai saya kerjakan untuk mengulang materi dictionary.
+
 ## Cara menjalankan
 
 1. Unduh file `.ipynb` dari repository ini.
@@ -28,6 +32,5 @@ Notebook hasil latihan dictionary Python (Latihan 1-10) dengan konteks data alat
 
 ## Rencana berikutnya
 
-- Menyelesaikan 20 soal pengulangan dictionary
 - Latihan `range` dan `while`
 - Latihan fungsi `def` dan `return`
