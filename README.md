@@ -23,6 +23,18 @@ Notebook hasil latihan dictionary Python (Latihan 1-10) dengan konteks data alat
 
 Notebook 20 soal pengulangan dictionary dengan konteks data toko/produk. Soal-soal ini sudah selesai saya kerjakan untuk mengulang materi dictionary.
 
+### `LATIHAN_RANGE_WHILE_PYTHON.ipynb`
+
+Notebook 20 soal `range` dan `while` yang sudah saya kerjakan dan dikoreksi. Setiap soal ada keterangan tentang apa yang sedang dipelajari dan bacaan kodenya dalam bahasa manusia, lalu tugas, hasil yang diharapkan, kode, dan outputnya:
+
+1. `for` dan `range`: angka awal, batas akhir, langkah, hitung mundur
+2. Akumulator dan nomor urut dari `index` list
+3. Menyaring angka dengan `%` dan `if`
+4. `while`: syarat yang menggambarkan aturan, nilai naik dan turun, hasil melewati batas
+5. Pencarian dengan `index`, memeriksa dulu baru pindah
+6. `break` dan `continue`
+7. Gabungan dan mini proyek gudang
+
 ## Cara menjalankan
 
 1. Unduh file `.ipynb` dari repository ini.
@@ -32,5 +44,4 @@ Notebook 20 soal pengulangan dictionary dengan konteks data toko/produk. Soal-so
 
 ## Rencana berikutnya
 
-- Latihan `range` dan `while`
 - Latihan fungsi `def` dan `return`
